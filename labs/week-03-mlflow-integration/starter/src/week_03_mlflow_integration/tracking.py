@@ -307,7 +307,6 @@ def search_sweep_runs(
     parent_id = latest_sweep_id(settings)
     if parent_id is None:
         return pd.DataFrame()
-    _ = (metric, min_f1)  # silence unused-argument warnings until you implement
     # TODO(student) — Exercise 4: the search_runs(...) call described above.
     return mlflow.search_runs(
         experiment_names=[settings.mlflow_experiment_name],
